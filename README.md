@@ -40,6 +40,8 @@
 
 需要一个能读写你电脑文件、能加载 Skill 的 AI 智能体。网页聊天框用不了。
 
+想先在浏览器里直接试跑开书五步、看顺手了再装到本地，可以先[在线试用阿序AI 长篇小说工作流 6.0](https://socialistic.ai/zh/skill/axu-novel-506eb6?utm_source=github&utm_medium=readme&utm_campaign=20261213-chinese-novel-gen-skill-authors&utm_content=hyperlink)。
+
 把整个 `axu-novel` 文件夹（不要只拷 SKILL.md）复制到智能体的 Skill 目录里：
 
 | 智能体 | 放到这里 |
