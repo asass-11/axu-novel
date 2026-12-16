@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""阿序AI 长篇小说工作流 6.0 只读辅助检查脚本。
+"""阿序AI 长篇小说工作流 6.1 只读辅助检查脚本。
 
 用途：初稿写完后查几件机械的事：字数和目标差多少、有没有漏删的流程标记和加粗、有没有原样照抄细纲或处境卡、章内哪些词组重复了好几次、常读的档案有没有超重。
 不查写得好不好：用词、情绪、句子松紧归写后自检（references/去AI味.md）和读者，脚本里不放词表，也不数连接词。
@@ -227,7 +227,7 @@ def main(章节文件: str, 大纲文件: str | None = None) -> None:
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     sys.stderr.reconfigure(encoding="utf-8")
-    解析器 = argparse.ArgumentParser(description="阿序AI 长篇小说工作流 6.0 只读辅助检查脚本")
+    解析器 = argparse.ArgumentParser(description="阿序AI 长篇小说工作流 6.1 只读辅助检查脚本")
     解析器.add_argument("章节文件", help="初稿或候选正文路径")
     解析器.add_argument("大纲文件", nargs="?", help="可选：04-大纲.md 路径")
     参数 = 解析器.parse_args()
